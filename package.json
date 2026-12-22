@@ -1,0 +1,13 @@
+{
+  "name": "babati-conference-server",
+  "version": "1.0.0",
+  "description": "QR signing + attendance sync server for Babati Conference app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
